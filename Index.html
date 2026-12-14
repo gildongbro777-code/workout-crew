@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>시련 출석</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  margin: 0;
+  padding: 25px;
+}
+.container {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+}
+h1 { text-align: center; }
+.member {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+button {
+  background: #222;
+  color: white;
+  border: 0;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>시련 출석</h1>
+<p>운동 출석 관리</p>
+<div id="members"></div>
+</div>
+<script>
+const names = ["세훈", "준서", "정훈", "사무엘"];
+const members = document.getElementById("members");
+
+names.forEach(name => {
+  const div = document.createElement("div");
+  div.className = "member";
+  div.innerHTML = `<strong>${name}</strong><button onclick="alert('${name} 출석!')">출석</button>`;
+  members.appendChild(div);
+});
+</script>
+</body>
+</html>
